@@ -101,7 +101,7 @@ Includes:
 
 ## 🤝 Let's Connect
 
-* 💼 LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rao%20Talha%20Shafqat-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rao-talha-shafqat-84a00142a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rao%20Talha%20Shafqat-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rao-talha-shafqat-84a00142a/)
 * 📫 GitHub: github.com/RaoTalhaShafqat
 
 > *"Building software where trust is enforced by code."*
