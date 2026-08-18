@@ -95,7 +95,7 @@ Includes:
 
 * Build production-ready Web3 applications
 * Contribute to open-source blockchain projects
-* Land a Blockchain/Smart Contract or AI Related Werkstudent role in Berlin
+* Land a Blockchain/Smart Contract, Software Engineering or AI Related Werkstudent role in Berlin
 
 ---
 
